@@ -2,7 +2,7 @@
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./Background.html"], // Oder entsprechend anpassen
+  content: ["./index.html"],
   theme: {
     extend: {
       keyframes: {

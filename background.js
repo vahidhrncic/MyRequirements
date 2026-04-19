@@ -101,7 +101,7 @@ const canvas = document.getElementById("networkCanvas");
           // Glühwürmchen-Kern
           ctx.beginPath();
           ctx.arc(firefly.x, firefly.y, firefly.radius, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(225, 255, 187) ${firefly.opacity})`;
+          ctx.fillStyle = `rgba(225, 255, 187, ${firefly.opacity})`;
           ctx.fill();
         });
       }
